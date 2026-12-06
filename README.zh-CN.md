@@ -6,7 +6,7 @@
 
 ---
 
-## AI 一键自动部署提示词（直接复制给 AI）
+## AI 一键自动部署提示词
 
 如果你不熟悉 Git 或浏览器扩展安装，直接复制下面这段提示词发给任意 AI 编程助手（如 Antigravity、Claude Code、Codex、Cursor、Gemini CLI 等），让 AI 自动帮你部署：
 
