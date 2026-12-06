@@ -6,7 +6,7 @@ Fix the persistent **`"Sorry, we ran into an issue"` (`HTTP 500`)** error on **C
 
 ---
 
-## Quick Setup with AI (Copy & Paste Prompt)
+## Quick Setup with AI
 
 Don't want to set it up manually? Copy the prompt below and send it to any AI coding assistant (e.g. Antigravity, Claude Code, Codex, Cursor, or Gemini CLI):
 
