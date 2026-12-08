@@ -11,7 +11,7 @@
 如果你不熟悉 Git 或浏览器扩展安装，直接复制下面这段提示词发给任意 AI 编程助手（如 Antigravity、Claude Code、Codex、Cursor、Gemini CLI 等），让 AI 自动帮你部署：
 
 ```text
-请帮我在本机部署 GitHub 仓库 https://github.com/prestonZ211/Coles-search-500-fix 的 Coles 搜索 500 修复扩展：
+请帮我在本机部署 GitHub 仓库 https://github.com/PrestonZ2000/Coles-search-500-fix 的 Coles 搜索 500 修复扩展：
 1. 将该仓库克隆（或下载解压）到我用户目录下的一个长期固定文件夹中（例如 Windows 下放到 %USERPROFILE%\coles-search-500-fix，macOS/Linux 下放到 ~/coles-search-500-fix），避免放在临时目录被误删。
 2. 检查并确认 `extension/manifest.json` 和 `extension/fix.js` 文件完整有效。
 3. 检测我电脑上安装了哪些浏览器（Chrome、Edge 或 Firefox），给出最简短的加载步骤（直接附上 `extension` 文件夹的完整绝对路径，或提供油猴脚本一键安装链接），并提示我不要删除该文件夹。
@@ -58,17 +58,19 @@
 
 ### 方法 1：Chrome / Edge 原生扩展（推荐，无需装油猴）
 
-1. 点击下载仓库压缩包：**[下载 ZIP](https://github.com/prestonZ211/Coles-search-500-fix/archive/refs/heads/main.zip)**，解压到一个不会误删的固定文件夹。
+1. 点击下载仓库压缩包：**[下载 ZIP](https://github.com/PrestonZ2000/Coles-search-500-fix/archive/refs/heads/main.zip)**，解压到一个不会误删的固定文件夹。
 2. 在浏览器地址栏打开 `chrome://extensions`（Chrome）或 `edge://extensions`（Edge）。
 3. 打开右上角的 **「开发者模式」** 开关。
 4. 点击左上角 **「加载已解压的扩展程序」**，选中解压目录里的 **`extension`** 文件夹。
 5. 回到 `https://www.coles.com.au/` 刷新页面即可永久恢复正常搜索。
 
+> **兜底提示（一般无需操作）**：插件已内置自动清洗旧 `OptanonConsent` Cookie 的逻辑；如果极少数情况下首次刷新仍因缓存报错，在 Chrome 地址栏打开 `chrome://settings/content/all?searchSubpage=coles` 单独删除一次 `coles.com.au` 的网站数据（不影响其他网站），再刷新即可。
+
 ### 方法 2：油猴脚本（支持 Chrome / Edge / Firefox / Safari）
 
 1. 先安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)。
 2. 点击下方链接一键安装脚本：
-   👉 **[一键安装 `coles-search-500-fix.user.js`](https://raw.githubusercontent.com/prestonZ211/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js)**
+   👉 **[一键安装 `coles-search-500-fix.user.js`](https://raw.githubusercontent.com/PrestonZ2000/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js)**
 3. 刷新 `https://www.coles.com.au/` 即可生效。
 
 ### 方法 3：零安装临时方案（仅限 Firefox）

@@ -11,7 +11,7 @@ Fix the persistent **`"Sorry, we ran into an issue"` (`HTTP 500`)** error on **C
 Don't want to set it up manually? Copy the prompt below and send it to any AI coding assistant (e.g. Antigravity, Claude Code, Codex, Cursor, or Gemini CLI):
 
 ```text
-Please help me deploy the "Coles Search 500 Fix" browser extension from https://github.com/prestonZ211/Coles-search-500-fix on my computer:
+Please help me deploy the "Coles Search 500 Fix" browser extension from https://github.com/PrestonZ2000/Coles-search-500-fix on my computer:
 1. Clone (or download and extract) the repository into a permanent, clean folder in my home directory (e.g. ~/coles-search-500-fix on macOS/Linux or %USERPROFILE%\coles-search-500-fix on Windows) so I won't accidentally delete it.
 2. Verify that `extension/manifest.json` and `extension/fix.js` exist and are valid.
 3. Detect which browsers I have installed (Chrome, Edge, or Firefox) and give me the exact shortest steps (including the exact absolute path to the `extension` folder) to load the extension or install the Tampermonkey userscript, then verify that Coles search works.
@@ -58,17 +58,19 @@ Do not modify my existing browser profiles or system language settings.
 
 ### Option 1: Chrome / Edge Extension (Recommended)
 
-1. Download this repository as a ZIP: **[Download ZIP](https://github.com/prestonZ211/Coles-search-500-fix/archive/refs/heads/main.zip)** and extract it to a permanent folder.
+1. Download this repository as a ZIP: **[Download ZIP](https://github.com/PrestonZ2000/Coles-search-500-fix/archive/refs/heads/main.zip)** and extract it to a permanent folder.
 2. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge).
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select the **`extension`** folder inside the extracted directory.
 5. Open or refresh `https://www.coles.com.au/` — search will now work reliably.
 
+> **Fallback tip (usually not needed)**: The fix automatically cleans any existing dirty `OptanonConsent` cookie. If a cached error still appears on the first reload, open `chrome://settings/content/all?searchSubpage=coles` and delete site data for `coles.com.au` only (other websites will not be affected), then refresh.
+
 ### Option 2: Userscript (Chrome / Edge / Firefox / Safari)
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
 2. Click to install directly:
-   👉 **[Install `coles-search-500-fix.user.js`](https://raw.githubusercontent.com/prestonZ211/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js)**
+   👉 **[Install `coles-search-500-fix.user.js`](https://raw.githubusercontent.com/PrestonZ2000/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js)**
 3. Refresh `https://www.coles.com.au/`.
 
 ### Option 3: No-Install Workaround (Firefox Only)

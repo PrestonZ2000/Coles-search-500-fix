@@ -1,17 +1,17 @@
 // ==UserScript==
 // @name         Coles Search 500 Fix
-// @namespace    https://github.com/prestonZ211/Coles-search-500-fix
-// @version      1.0.0
+// @namespace    https://github.com/PrestonZ2000/Coles-search-500-fix
+// @version      1.0.1
 // @description  Fix HTTP 500 ("Sorry, we ran into an issue") on Coles Online (coles.com.au) caused by non-ASCII timezone names in OptanonConsent cookie.
-// @author       prestonZ211
+// @author       PrestonZ2000
 // @match        *://*.coles.com.au/*
 // @run-at       document-start
 // @grant        none
 // @license      MIT
-// @homepageURL  https://github.com/prestonZ211/Coles-search-500-fix
-// @supportURL   https://github.com/prestonZ211/Coles-search-500-fix/issues
-// @downloadURL  https://raw.githubusercontent.com/prestonZ211/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js
-// @updateURL    https://raw.githubusercontent.com/prestonZ211/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js
+// @homepageURL  https://github.com/PrestonZ2000/Coles-search-500-fix
+// @supportURL   https://github.com/PrestonZ2000/Coles-search-500-fix/issues
+// @downloadURL  https://raw.githubusercontent.com/PrestonZ2000/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js
+// @updateURL    https://raw.githubusercontent.com/PrestonZ2000/Coles-search-500-fix/main/userscript/coles-search-500-fix.user.js
 // ==/UserScript==
 
 (() => {
